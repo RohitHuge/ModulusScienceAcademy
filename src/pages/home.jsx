@@ -11,6 +11,7 @@ import pandharisir from '../assets/pandharisir.profilephoto.webp';
 import { Helmet } from 'react-helmet-async';
 import { TestimonialCard, TESTIMONIALS, STUDENT_ACHIEVEMENTS } from './achievements';
 import { BLOG_POSTS } from '../data/blogPosts';
+import VideoSection from '../components/VideoSection';
 
 // Add smooth scroll CSS globally
 if (typeof window !== 'undefined') {
@@ -1020,6 +1021,7 @@ export default function Home() {
       <AnchorNavigation />
       <Hero onApplyClick={handleAdmissionInfo} />
       <MHTCETResultsSection />
+      <VideoSection page="home" title="Life at Modulus" subtitle="Hear from our students and see our celebrations" highlighted />
       <Courses />
       <Testimonials />
       <Mentors />

@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import VideoSection from '../components/VideoSection';
 import { Button } from 'antd';
 import { LeftOutlined, RightOutlined, CloseOutlined } from '@ant-design/icons';
 import { Helmet } from 'react-helmet-async';
@@ -347,6 +348,8 @@ export default function Gallery() {
           </h2>
           <Slideshow />
         </div>
+
+        <VideoSection page="gallery" title="Videos" />
 
         {/* Gallery Grid Section */}
         <div>
