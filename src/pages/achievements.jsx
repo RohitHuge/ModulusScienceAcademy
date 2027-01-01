@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import VideoSection from '../components/VideoSection';
 import { Link, useNavigate } from 'react-router-dom';
 import logo from '../assets/logo.png';
 import { Header, Footer } from './home';
@@ -857,6 +858,7 @@ export default function Achievements() {
       <MHTCETResultsSection />
       <TenthBoardSection />
       <StudentAchievementsCarousel />
+      <VideoSection page="achievements" title="Student Stories" />
       <TestimonialsSection />
       <Footer />
     </div>

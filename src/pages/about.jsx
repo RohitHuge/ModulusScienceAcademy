@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import VideoSection from '../components/VideoSection';
 // import logo from '../assets/logo.png';
 // import { Link, useNavigate } from 'react-router-dom';
 import sandipsir from '../assets/sandipsir.profilephoto.webp';
@@ -405,6 +406,7 @@ export default function About() {
       <CoreValues />
       <Philosophy />
       {/* <FacilitiesGallery /> */}
+      <VideoSection page="about" title="Campus Life" />
       <AchievementsRecognition />
       <Footer />
     </div>
